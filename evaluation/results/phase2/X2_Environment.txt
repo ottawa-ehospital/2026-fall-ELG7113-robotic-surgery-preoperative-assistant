@@ -1,0 +1,7 @@
+date: 2026-12-14 12:16
+platform: Windows-10-10.0.26300-SP0
+processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+python: 3.11.9
+torch: 2.15.0+cpu (threads 8)
+faiss/langchain: see Project_File_Inventory.md section 3
+repetitions: 10 (+1 warm-up)

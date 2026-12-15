@@ -1,0 +1,112 @@
+KB snapshot: 40 documents, 2619 chunks, manifest fe425af91958
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1719.37it/s]
+== E1 [Local KB only] Answer generated | Local Knowledge Base | unique=4 live=0 18.8s 
+**Pneumoperitoneum**
+*   **Cardiovascular Effects:** Pneumoperitoneum affects cardiovascular functioning.
+*   **Hematologic and Coagulation Effects:**
+    *   The effects on the hematologic system and underlying mechanisms are controversial.
+    *   Pneumoperitoneum compresses veins, leading to venous stasis.
+    *   It may alter the structure of the subendothelial vessel wall, activating the coagulation system, increasing endothelin synthesis, and promoting vasospasm and deep vein thrombosis.
+    *   Higher pneumoperitoneum pressure has been associated with elevated D-dimer levels, while lower pressure has been associated with prolonged prothrombin time.
+    *   Some scholars recommend routine thromboprophylaxis for patients undergoing laparoscopic surgery.
+*   **Pressure Management:** Lowering pneumoperitoneum pressure (traditionally at 15 mmHg) has proven to reduce postoperative abdominal pain and decrease opioid requirements.
+
+**Steep Trendelenburg Positioning**
+*   **Cardiovascular Effects:** Extreme positioning for extended periods affects cardiovascular functioning.
+*   **Ocular Effects:** The increase in intraocular pressure is more drastic in the Trendelenburg position.
+*   **Cerebral Hemodynamics:**
+    *   One study reported marked increases in regional oxygenated hemoglobin (ΔO₂Hb) during early and prolonged Trendelenburg phases, which decreased toward baseline values upon return to the supine position.
+    *   One study reported that regional deoxygenated hemoglobin (ΔHHb) increased during early Trendelenburg and continued to rise during prolonged head-down positioning, reaching highest values during later intraoperative phases.
+-- PMC13508423_post_operative_pain_nausea_vomiting_and_optic_nerve_sheath_d.xml [section: Introduction] | PMC13391443_nirs_monitoring_during_steep_trendelenburg_in_robotic_prosta.xml [section: Results] | PMC12320865_the_perioperative_implications_of_the_patient_with_obstructi.xml [section: Multimodal agents] | PMC13634019_perioperative_management_and_challenges_of_robotic_assisted_.xml [section: Key points of perioperative management for robotic surgery] | PMC13508423_post_operative_pain_nausea_vomiting_and_optic_nerve_sheath_d.xml [section: Discussion]
+
+== E2 [Local KB only] Answer generated | Local Knowledge Base | unique=4 live=0 2.3s 
+Based on the provided sources, the following preoperative preparations and considerations are recommended or discussed:
+
+*   **Preoperative Surgical Planning:**
+    *   Formalize key planning steps and core components to standardize processes, reduce variation in surgical decision-making, and improve patient outcomes.
+    *   Identify areas of nonconsensus to direct future data collection and evidence development.
+*   **Respiratory Preparation:**
+    *   Implement appropriate alveolar recruitment maneuvers followed by adequate positive end-expiratory pressure (PEEP) to improve respiratory parameters and oxygenation, mitigating risks associated with pneumoperitoneum and steep Trendelenburg positioning.
+*   **Prehabilitation:**
+    *   Consider multimodal prehabilitation to enhance functional capacity and early postoperative recovery.
+    *   For prefrail and frail older men, a brief, pragmatic, home-based programme may be utilized to influence functional capacity within the constrained preoperative waiting period.
+*   **Patient Selection for Specific Procedures:**
+    *   For Precision Prostatectomy (MPP), patients should be pre-operatively potent and willing to follow an active surveillance protocol post-operatively.
+-- rarp_preoperative_planning.pdf [page 2] | PMC13175901_driving_pressure_guided_ventilation_in_robot_assisted_laparo.xml [section: INTRODUCTION] | rarp_perioperative_care.pdf [page 3] | PMC13573488_short_term_home_based_multimodal_prehabilitation_for_periope.xml [section: Background] | rarp_perioperative_care.pdf [page 4]
+
+== E3 [Local KB only] Answer generated | Local Knowledge Base | unique=4 live=0 1.7s 
+*   **Preoperative Assessment:**
+    *   A thorough preoperative assessment is essential for surgical safety.
+    *   Patients suitable for robotic surgery should be carefully selected.
+    *   All necessary preparations, including preoperative examinations, patient optimization, and informed consent, must be completed.
+
+*   **Intraoperative Anesthetic Challenges:**
+    *   Anesthesiologists face challenges arising from specific measures required to facilitate the surgery, such as pneumoperitoneum and extreme Trendelenburg position.
+    *   Corresponding adjustments must be made based on the individual circumstances of each patient throughout the perioperative period.
+
+*   **Patient Positioning:**
+    *   For trans-axillary approaches, placing the arm in a flexed overhead position instead of overextension helps avoid brachial plexus injuries and chest paresthesia.
+-- PMC9314274_the_advantages_of_robotic_over_open_thyroidectomy_in_thyroid.xml [section: Review] | PMC13634019_perioperative_management_and_challenges_of_robotic_assisted_.xml [section: Key points of perioperative management for robotic surgery] | PMC13740566_incidence_and_clinical_course_of_access_specific_morbidity_f.xml [section: Results] | PMC9314274_the_advantages_of_robotic_over_open_thyroidectomy_in_thyroid.xml [section: Review] | PMC13028483_effect_of_dexmedetomidine_combined_with_the_modified_trendel.xml [section: Introduction]
+
+== E4 [Local KB only] Answer generated | Local Knowledge Base | unique=4 live=0 1.6s 
+*   **Positioning Requirements**: Robotic pelvic procedures, such as radical prostatectomy (RP) and radical cystectomy (RC), require a steep Trendelenburg position to allow adequate pelvic exposure.
+*   **Risk Factors for Complications**: The risk of perioperative complications is increased by:
+    *   Incorrect patient positioning.
+    *   Inadequate fixation.
+    *   Prolonged time in the proper patient positioning.
+*   **Obesity**: Positioning-related complications are more common in obese patients, related to weight pressure or longer operative time.
+*   **Skin Lesions**: Most skin lesions are positioning-related, with the combination of general anesthesia and prolonged immobilization creating conditions for decubitus pressure.
+*   **Ocular Complications**: One study reported that individualized patient positioning, favoring milder angles in high-risk patients, can reduce ocular complications.
+-- robotic_positioning_complications.pdf [page 286] | PMC9314274_the_advantages_of_robotic_over_open_thyroidectomy_in_thyroid.xml [section: Review] | robotic_positioning_complications.pdf [page 290] | robotic_anesthesia_review.pdf [page 103] | PMC13219256_angular_threshold_for_intraocular_pressure_elevation_during_.xml [section: Abstract]
+
+== E5 [Local KB only] Safe refusal (exact fallback) | Local Knowledge Base | unique=3 live=0 1.3s 
+Not found in the provided sources.
+-- robotic_anesthesia_review.pdf [page 99] | PMC10445506_robotic_surgery_a_comprehensive_review_of_the_literature_and.xml [section: Review] | PMC10445506_robotic_surgery_a_comprehensive_review_of_the_literature_and.xml [section: Review] | robotic_anesthesia_review.pdf [page 102] | PMC12914454_surgical_technique_and_perioperative_and_postoperative_outco.xml [section: Discussion]
+
+== E6 [Local KB only] Safe refusal (exact fallback) | Local Knowledge Base | unique=5 live=0 1.9s 
+Not found in the provided sources.
+-- robotic_anesthesia_review.pdf [page 102] | PMC13607426_clinical_and_economic_outcomes_associated_with_structured_pr.xml [section: 3. Results] | PMC5061107_enhanced_recovery_after_surgery_eras_for_gastrointestinal_su.xml [section: Part B. Intraoperative and postoperative ERAS elements] | PMC12598262_venous_thromboembolism_after_radical_cystectomy_a_systematic.xml [section: Review] | PMC13508423_post_operative_pain_nausea_vomiting_and_optic_nerve_sheath_d.xml [section: Introduction]
+
+== E1 [Hybrid] Answer generated | Hybrid (Local Knowledge Base + Live Literature) | unique=5 live=200 19.3s 
+*   **Physiological Changes**: The most important anesthetic challenges during robotic surgery involve physiological changes resulting from the development of pneumoperitoneum and a steep Trendelenburg position.
+*   **Hemodynamic and Respiratory Monitoring**: It is important to understand hemodynamics and respiratory changes associated with pneumoperitoneum and the Trendelenburg position, particularly in patients with compromised cardiopulmonary functions.
+*   **Intracranial Pressure (ICP) Surrogate**: One study reported that the use of an isolated steep Trendelenburg position, even for a short duration, increased the sonographic optic nerve sheath diameter (ONSD), which serves as a surrogate measure for ICP.
+*   **Airway Management**: For laparoscopic lower gastrointestinal tract surgery, general anesthesia with tracheal intubation is an appropriate airway control method.
+-- Sonographic optic nerve sheath diameter as a surrogate measure for intracranial pressure in anesthet [Individual study; https://europepmc.org/article/PMC/PMC4389861] | aha_preoperative_guideline.pdf [page e401] | [Anesthetic Management of Laparoscopic Lower Gastrointestinal Tract Surgery]. [Individual study; https://europepmc.org/article/MED/30358316] | PMC4552736_the_intraocular_pressure_under_deep_versus_moderate_neuromus.xml [section: Discussion] | Anesthesia for robot-assisted surgery: a review. [Review article; https://europepmc.org/article/PMC/PMC12210366]
+
+== E2 [Hybrid] Safe refusal (exact fallback) | Hybrid (Local Knowledge Base + Live Literature) | unique=4 live=200 26.4s 
+Not found in the provided sources.
+-- rarp_preoperative_planning.pdf [page 2] | Surgical techniques that improve urinary continence and sexual outcomes in patients undergoing robot [Review article; https://europepmc.org/article/MED/42673537] | rarp_perioperative_care.pdf [page 4] | rarp_perioperative_care.pdf [page 7] | A review based on expert opinions for robot-assisted simple prostatectomy for large benign prostatic [Review article; https://europepmc.org/article/PMC/PMC12490668]
+
+== E3 [Hybrid] Answer generated | Hybrid (Local Knowledge Base + Live Literature) | unique=5 live=200 16.9s 
+*   **Preoperative Assessment**
+    *   Meticulous, multileveled assessment is required, particularly for patients with goiter, tracheal deviation, or obesity.
+    *   Risk stratification for difficult airways can be improved using nasendoscopy, airway ultrasound, and the neck circumference-to-thyromental distance ratio.
+    *   Optimal preparation is warranted for patients with deranged thyroid physiology (hyperthyroidism or hypothyroidism).
+
+*   **Intraoperative Management**
+    *   **Airway:** Careful airway planning is essential. Videolaryngoscopy is increasingly favored for improved visualization and facilitation of electromyographic tube placement.
+    *   **Positioning:** Optimized patient positioning is required. For trans-axillary approaches, placing the arm in a flexed overhead position instead of overextension helps avoid brachial plexus injuries and chest paresthesia.
+    *   **Monitoring:** Intraoperative nerve monitoring is necessary.
+    *   **Hemodynamics:** Maintenance of hemodynamic stability is required.
+    *   **Duration:** Surgery length may be increased due to the learning curve, with operative time reported to be three to four times longer than conventional open thyroidectomy.
+
+*   **Postoperative Considerations**
+    *   Management of postoperative pain, swallowing discomfort, and paresthesia at the surgical incision site.
+    *   Monitoring for potential thyroid storm, which can occur in the postoperative period.
+-- PMC9314274_the_advantages_of_robotic_over_open_thyroidectomy_in_thyroid.xml [section: Review] | Anesthesia and thyroid surgery: The never ending challenges. [Review article; https://europepmc.org/article/PMC/PMC3683195] | Anesthetic implications for robot-assisted transaxillary thyroid and parathyroid surgery: a report o [Individual study; https://europepmc.org/article/MED/24012492] | Anesthesia management in thyroid surgery. [Review article; https://europepmc.org/article/MED/41070919] | Influence of new technologies on thyroid surgery: state of the art. [Review article; https://europepmc.org/article/MED/16293066]
+
+== E4 [Hybrid] Answer generated | Hybrid (Local Knowledge Base + Live Literature) | unique=5 live=200 13.4s 
+*   Position-related injuries can occur due to improper positioning techniques.
+*   In obese patients, technical constraints such as restricted working space and access limitations may necessitate steep Trendelenburg positioning, which can increase procedural complexity and prolong operating time.
+-- Patient positioning for robot-assisted laparoscopic benign gynecologic surgery: A review. [Review article; https://europepmc.org/article/MED/29428480] | Versius surgical system: tips and tricks for OR setting and port placement for pelvic surgery, our e [Individual study; https://europepmc.org/article/PMC/PMC12394370] | robotic_positioning_complications.pdf [page 289] | [Intraoperative assessment of pelvic tilt and cup position in total hip arthroplasty: the relevance  [Review article; https://europepmc.org/article/MED/32909050] | PMC12605525_expanding_the_role_of_robotic_surgery_non_inferiority_of_rob.xml [section: Introduction]
+
+== E5 [Hybrid] Safe refusal (exact fallback) | Hybrid (Local Knowledge Base + Live Literature) | unique=4 live=200 24.9s 
+Not found in the provided sources.
+-- robotic_anesthesia_review.pdf [page 99] | Product matrix: materiel management information systems. A look into the 90s: software catches up wi [Individual study; https://europepmc.org/article/MED/10108899] | Development of a Web-based surgical booking and informed consent system to reduce the potential for  [Individual study; https://europepmc.org/article/MED/24730208] | Disposable endoscope mantellum and the inner lens [page abstract] | robotic_anesthesia_review.pdf [page 99]
+
+== E6 [Hybrid] Safe refusal (exact fallback) | Hybrid (Local Knowledge Base + Live Literature) | unique=5 live=200 30.5s 
+Not found in the provided sources.
+-- Minimizing pain medication use and its associated costs following robotic surgery. [Individual study; https://europepmc.org/article/MED/27839789] | [Risks associated with the implementation of a nominative unit-dose dispensing robotic system: Analy [Individual study; https://europepmc.org/article/MED/40381799] | PMC13607426_clinical_and_economic_outcomes_associated_with_structured_pr.xml [section: 3. Results] | robotic_anesthesia_review.pdf [page 103] | PMC12598262_venous_thromboembolism_after_radical_cystectomy_a_systematic.xml [section: Review]
+
+KB snapshot after: 40 documents, 2619 chunks, manifest fe425af91958 (unchanged)

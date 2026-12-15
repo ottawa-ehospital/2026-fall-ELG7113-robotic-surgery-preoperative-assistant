@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1996.83it/s]
+X3-Q1-Local attempt 1: ok 60.43s 
+X3-Q1-Hybrid attempt 1: ok 73.44s 
+X3-Q3-Local attempt 1: ok 2.22s 
+X3-Q3-Hybrid attempt 1: ok 111.89s 
+X3-Q5-Local attempt 1: ok 3.09s 
+X3-Q5-Hybrid attempt 1: ok 54.32s 
+snapshot unchanged | done

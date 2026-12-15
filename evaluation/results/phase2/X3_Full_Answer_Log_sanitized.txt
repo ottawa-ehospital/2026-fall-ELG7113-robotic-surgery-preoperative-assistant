@@ -1,0 +1,93 @@
+X3 run started 2026-12-14T12:04:26
+Model/params: {"model": "qwen/qwen3.8-27b", "temperature_sent": 1e-08, "max_tokens": 900}
+Snapshot before: {"documents": 40, "chunks": 2619, "manifest_sha256": "fe425af919584e9b6c8070d8f9addfbccabbb07b2f1c324d90e17d7ee45b3f9b", "medibot_sha256": "58d747ad674a1d462b2c48485dbae9afe8305a8761fc811589412cd7a164713f", "literature_sha256": "6ddcc41c1a2dbf101e6ab8aeb3caf7ea6f40105a804155a90b59de475b34663c"}
+Auto-add: not invoked (answer_question() never grows the KB)
+
+===== X3-Q1-Local attempt 1 [ok] 2026-12-14T12:04:26 latency 60.43s
+Q: Why is preoperative surgical planning important before robotic-assisted radical prostatectomy?
+Origin: Local Knowledge Base | live records: 0 | distinct sources: 3 | refusal: No
+ANSWER:
+Preoperative surgical planning for robotic-assisted radical prostatectomy (RARP) is important because it:
+
+*   Formalizes the principles and core components of the planning process.
+*   Aims to standardize the components and processes involved to reduce variation in surgical decision-making.
+*   Supports improved patient outcomes.
+-- PASSAGES (submission copy: passage text removed; source metadata kept):
+[1] KB PDF page | Best Practice in Preoperative Surgical Planning for Robotic-assisted Radical Prostatectomy: A European Consensus Statement | 2 | Curated document | rarp_preoperative_planning.pdf
+[2] KB PDF page | Robot-assisted radical prostatectomy: Advancements in surgical technique and perioperative care | 7 | Curated document | rarp_perioperative_care.pdf
+[3] KB PDF page | Best Practice in Preoperative Surgical Planning for Robotic-assisted Radical Prostatectomy: A European Consensus Statement | 1 | Curated document | rarp_preoperative_planning.pdf
+[4] KB PDF page | Robot-assisted radical prostatectomy: Advancements in surgical technique and perioperative care | 4 | Curated document | rarp_perioperative_care.pdf
+[5] KB article section | Short-term home-based multimodal prehabilitation for perioperative functional recovery in prefrail and frail older men undergoing radical prostatectomy: a randomized controlled trial | Discussion | Individual study | PMC13573488_short_term_home_based_multimodal_prehabilitation_for_periope.xml
+===== X3-Q1-Hybrid attempt 1 [ok] 2026-12-14T12:06:31 latency 73.44s
+Q: Why is preoperative surgical planning important before robotic-assisted radical prostatectomy?
+Origin: Hybrid (Local Knowledge Base + Live Literature) | live records: 200 | distinct sources: 5 | refusal: No
+ANSWER:
+*   A preoperative surgical plan is essential prior to undertaking any robotic-assisted radical prostatectomy (RARP).
+*   It facilitates the optimal execution of surgery.
+*   It provides the best available information to the surgeon to refine the technique.
+*   It potentially improves oncological, perioperative, and functional outcomes.
+-- PASSAGES (submission copy: passage text removed; source metadata kept):
+[1] live abstract | Best Practice in Preoperative Surgical Planning for Robotic-assisted Radical Prostatectomy: A European Consensus Statement. | abstract | Guideline or consensus | https://europepmc.org/article/MED/41513558
+[2] KB PDF page | Best Practice in Preoperative Surgical Planning for Robotic-assisted Radical Prostatectomy: A European Consensus Statement | 1 | Curated document | rarp_preoperative_planning.pdf
+[3] live abstract | Surgical margins and biochemical recurrence after the introduction of robot-assisted radical prostatectomy. | abstract | Individual study | https://europepmc.org/article/PMC/PMC13682541
+[4] KB PDF page | Robot-assisted radical prostatectomy: Advancements in surgical technique and perioperative care | 7 | Curated document | rarp_perioperative_care.pdf
+[5] live abstract | Trifecta Outcomes After Use of 3-Dimensional Digital Models for Planning of Robotic Prostatectomy: A Secondary Analysis of a Randomized Clinical Trial. | abstract | Individual study | https://europepmc.org/article/PMC/PMC11406400
+===== X3-Q3-Local attempt 1 [ok] 2026-12-14T12:08:50 latency 2.22s
+Q: How should DOACs be managed before high-bleeding-risk surgery?
+Origin: Local Knowledge Base | live records: 0 | distinct sources: 4 | refusal: Yes (exact fallback)
+ANSWER:
+Not found in the provided sources.
+-- PASSAGES (submission copy: passage text removed; source metadata kept):
+[1] KB PDF page | Perioperative Management of Antithrombotic Therapy | e227 | Curated document | chest_anticoagulation_guideline.pdf
+[2] KB article section | Postoperative Patient-Reported Visual Symptoms After Robot-Assisted Laparoscopic Radical Prostatectomy in Steep Trendelenburg: A Prospective Single-Center Observational Cohort Study | 2. Background | Individual study | PMC13208871_postoperative_patient_reported_visual_symptoms_after_robot_a.xml
+[3] KB PDF page | Complications in robotic urological surgeries and how to avoid them: A systematic review | 289 | Curated document | robotic_positioning_complications.pdf
+[4] KB PDF page | 2024 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines | e396 | Curated document | aha_preoperative_guideline.pdf
+[5] KB PDF page | Perioperative Management of Antithrombotic Therapy | e210 | Curated document | chest_anticoagulation_guideline.pdf
+===== X3-Q3-Hybrid attempt 1 [ok] 2026-12-14T12:09:57 latency 111.89s
+Q: How should DOACs be managed before high-bleeding-risk surgery?
+Origin: Hybrid (Local Knowledge Base + Live Literature) | live records: 200 | distinct sources: 5 | refusal: No
+ANSWER:
+*   **Interruption:** DOACs can be interrupted for planned procedures without the need for "bridging" with low-molecular-weight heparin (LMWH).
+*   **Resumption:** For high-bleeding-risk surgery or procedures, DOACs should be resumed 48 to 72 hours after the procedure.
+*   **General Recommendation:** In patients who had DOAC interruption for an elective surgery or procedure, it is suggested to resume DOACs > 24 hours after the surgery/procedure over resuming them within 24 hours.
+*   **Monitoring:** DOACs do not require routine laboratory testing.
+-- PASSAGES (submission copy: passage text removed; source metadata kept):
+[1] live abstract | Prevention of Gastrointestinal Bleeding in Patients Receiving Direct Oral Anticoagulants: A Narrative Review and Practical Framework for Prescribers. | abstract | Review article | https://europepmc.org/article/PMC/PMC13407246
+[2] KB PDF page | Perioperative Management of Antithrombotic Therapy | e227 | Curated document | chest_anticoagulation_guideline.pdf
+[3] live abstract | Perioperative management of DOAC in elective orthopedic surgery: a prospective cohort analysis. | abstract | Individual study | https://europepmc.org/article/PMC/PMC13754286
+[4] KB PDF page | 2024 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines | e396 | Curated document | aha_preoperative_guideline.pdf
+[5] live abstract | 2025 Guidelines for direct oral anticoagulants: a practical guidance on the prescription, laboratory testing, peri-operative and bleeding management. | abstract | Guideline or consensus | https://europepmc.org/article/PMC/PMC12240022
+===== X3-Q5-Local attempt 1 [ok] 2026-12-14T12:12:54 latency 3.09s
+Q: What preoperative cardiovascular factors should be assessed before noncardiac surgery?
+Origin: Local Knowledge Base | live records: 0 | distinct sources: 3 | refusal: No
+ANSWER:
+*   **Perioperative Risk Assessment:** Evaluate the patient’s immediate surgical risk and determine the need for additional cardiovascular testing.
+*   **Functional Status:** Assess the patient’s functional capacity.
+*   **Cardiovascular Testing:** Consider appropriate use of cardiovascular testing and screening, which may include:
+    *   Exercise testing
+    *   Imaging
+    *   Biomarker assessment
+*   **Risk Stratification Tools:** Utilize preoperative scoring tools to identify patients at risk for complications and stratify perioperative risk. Examples include:
+    *   **P-POSSUM:** Predicts mortality and morbidity using 12 physiological and 6 operative variables.
+    *   **Lees Index:** Predicts perioperative cardiac complications using 6 preoperative clinical factors.
+    *   **Cardiovascular Risk Calculator:** Predicts myocardial infarct or cardiac arrest using 4 preoperative clinical factors.
+-- PASSAGES (submission copy: passage text removed; source metadata kept):
+[1] KB PDF page | 2024 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines | e355 | Curated document | aha_preoperative_guideline.pdf
+[2] KB article section | Issues and considerations in perioperative management of robotic coronary bypass grafting | Preoperative considerations | Individual study | PMC11327413_issues_and_considerations_in_perioperative_management_of_rob.xml
+[3] KB PDF page | 2024 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines | e382 | Curated document | aha_preoperative_guideline.pdf
+[4] KB article section | Enhanced Recovery After Surgery (ERAS) for gastrointestinal surgery, part 2: consensus statement for anaesthesia practice | Part A. Preoperative ERAS elements | Guideline or consensus | PMC5061107_enhanced_recovery_after_surgery_eras_for_gastrointestinal_su.xml
+===== X3-Q5-Hybrid attempt 1 [ok] 2026-12-14T12:14:02 latency 54.32s
+Q: What preoperative cardiovascular factors should be assessed before noncardiac surgery?
+Origin: Hybrid (Local Knowledge Base + Live Literature) | live records: 200 | distinct sources: 4 | refusal: No
+ANSWER:
+*   **Focused History and Physical Examination**: The preoperative cardiovascular evaluation begins with a focused history and physical examination, along with a careful review of the patient’s medical history.
+*   **Cardiac Disease Identification**: Assessment includes the identification of cardiac diseases and the use of specific biomarkers.
+*   **Right Ventricular Function**: Evaluation of right ventricular function is a component of the preoperative assessment, particularly in high-risk patients.
+*   **Stress Testing**: Preoperative stress testing may be utilized in the evaluation of patients undergoing noncardiac surgery.
+*   **Modifiable Risk Factors**: The goal is to evaluate and reduce immediate surgical risk by identifying modifiable cardiovascular risks, which informs perioperative care and management changes.
+-- PASSAGES (submission copy: passage text removed; source metadata kept):
+[1] live abstract | Diagnosing Perioperative Cardiovascular Risks in Noncardiac Surgery Patients. | abstract | Review article | https://europepmc.org/article/PMC/PMC6732619
+[2] live abstract | Preoperative Diagnostic Assessment of Patients with Cardiovascular Risk Factors Undergoing Noncardiac Surgery: A 2025 Update. | abstract | Review article | https://europepmc.org/article/PMC/PMC12352404
+[3] KB PDF page | 2024 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines | e355 | Curated document | aha_preoperative_guideline.pdf
+[4] live abstract | Perioperative cardiac risk reduction in non cardiac surgery. | abstract | Review article | https://europepmc.org/article/MED/37140483
+[5] KB PDF page | 2024 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines | e418 | Curated document | aha_preoperative_guideline.pdf

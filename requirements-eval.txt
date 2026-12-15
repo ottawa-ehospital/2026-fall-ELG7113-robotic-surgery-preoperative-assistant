@@ -1,0 +1,3 @@
+# Optional: only needed to regenerate the X1/X2 figures (evaluation/phase2/X1_X2_Figures.py).
+-r requirements.txt
+matplotlib==3.11.2

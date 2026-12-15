@@ -1,0 +1,344 @@
+{
+ "description": "Reference copy of the final knowledge-base manifest (metadata only: relative paths, SHA-256, counts). No document text.",
+ "snapshot": "Final evaluated snapshot, 1 Dec 2026 (unchanged through 14 Dec 2026)",
+ "original_manifest_sha256": "fe425af919584e9b6c8070d8f9addfbccabbb07b2f1c324d90e17d7ee45b3f9b",
+ "original_manifest_sha256_short": "fe425af91958",
+ "note_paths": "The original manifest stores Windows-style keys (data\\\\...). Paths here use '/'. ingest.py compares paths literally, so on Linux/macOS run 'python create_memory_for_llm.py --rebuild'.",
+ "index_configuration": {
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimensions": 384,
+  "faiss_index": "IndexFlatL2",
+  "chunk_size": 1000,
+  "chunk_overlap": 150,
+  "indexed_units_definition": "PDF pages (PyPDFLoader) or JATS-XML abstract/top-level body sections after the back-matter filter"
+ },
+ "totals": {
+  "documents": 40,
+  "pdf_documents": 6,
+  "xml_documents": 34,
+  "indexed_units": 432,
+  "chunks": 2619
+ },
+ "files": [
+  {
+   "path": "data/aha_preoperative_guideline.pdf",
+   "sha256": "f9d20a702175407eb265dd09d5fed17f568b209e6b3ffa1b9d3fe14953360782",
+   "indexed_units": 92,
+   "chunks": 670,
+   "type": "pdf",
+   "pmcid": ""
+  },
+  {
+   "path": "data/chest_anticoagulation_guideline.pdf",
+   "sha256": "f3e27d8105ab5073bab1bf5d5b8b98c437fdb9505a5db477cd346397bd3cacf6",
+   "indexed_units": 39,
+   "chunks": 243,
+   "type": "pdf",
+   "pmcid": ""
+  },
+  {
+   "path": "data/open_access/PMC10445506_robotic_surgery_a_comprehensive_review_of_the_literature_and.xml",
+   "sha256": "003f7b2e85d69c628ae89013f3101d9aa82c755a6663d6d98ffd0797fef37d78",
+   "indexed_units": 5,
+   "chunks": 45,
+   "type": "jats-xml",
+   "pmcid": "PMC10445506"
+  },
+  {
+   "path": "data/open_access/PMC10707255_can_the_modified_frailty_index_mfi_predict_intraoperative_an.xml",
+   "sha256": "e3e222367778dcf0bf1b5173cd2b97951bce6e1de063b3d06318f2b704a111b4",
+   "indexed_units": 6,
+   "chunks": 27,
+   "type": "jats-xml",
+   "pmcid": "PMC10707255"
+  },
+  {
+   "path": "data/open_access/PMC11282474_perioperative_quality_initiative_poqi_international_consensu.xml",
+   "sha256": "c98f34dc499298a93fc13788ba5c5f9ac0dfaa57d764c478ac12add085fc76bd",
+   "indexed_units": 14,
+   "chunks": 58,
+   "type": "jats-xml",
+   "pmcid": "PMC11282474"
+  },
+  {
+   "path": "data/open_access/PMC11327413_issues_and_considerations_in_perioperative_management_of_rob.xml",
+   "sha256": "f3b3bedf4f4f3c3008209bf5406d52173894a5f6b42d8ad4198a6df72fa11433",
+   "indexed_units": 6,
+   "chunks": 21,
+   "type": "jats-xml",
+   "pmcid": "PMC11327413"
+  },
+  {
+   "path": "data/open_access/PMC12072896_impact_of_the_enhanced_recovery_after_surgery_protocol_on_th.xml",
+   "sha256": "6ade41eb6214d67d86ae048faa52de9e22427d8e039df03f443bdd9d5b4b8591",
+   "indexed_units": 10,
+   "chunks": 32,
+   "type": "jats-xml",
+   "pmcid": "PMC12072896"
+  },
+  {
+   "path": "data/open_access/PMC12197981_venous_thromboembolism_risk_for_patients_with_bmi_40_kg_m_lt.xml",
+   "sha256": "00e2249fb9dc854150676232fc24324cef481aee9cd9b3eba7fcb10eb87f966c",
+   "indexed_units": 6,
+   "chunks": 22,
+   "type": "jats-xml",
+   "pmcid": "PMC12197981"
+  },
+  {
+   "path": "data/open_access/PMC12320865_the_perioperative_implications_of_the_patient_with_obstructi.xml",
+   "sha256": "e568cbc472a5bc5206a2665ed2b4a819742913ce205498f1cf9aa188af48ca71",
+   "indexed_units": 16,
+   "chunks": 46,
+   "type": "jats-xml",
+   "pmcid": "PMC12320865"
+  },
+  {
+   "path": "data/open_access/PMC12598262_venous_thromboembolism_after_radical_cystectomy_a_systematic.xml",
+   "sha256": "72e0a608ec35dcaf86c52f51d1174b83acdbbfcce777da63952a64cbffe3f60c",
+   "indexed_units": 5,
+   "chunks": 26,
+   "type": "jats-xml",
+   "pmcid": "PMC12598262"
+  },
+  {
+   "path": "data/open_access/PMC12605525_expanding_the_role_of_robotic_surgery_non_inferiority_of_rob.xml",
+   "sha256": "ef3097fbcd196f5b266e5f887400b57e02c7f022b247dc81ff7f5221c0da3fc9",
+   "indexed_units": 9,
+   "chunks": 39,
+   "type": "jats-xml",
+   "pmcid": "PMC12605525"
+  },
+  {
+   "path": "data/open_access/PMC12914454_surgical_technique_and_perioperative_and_postoperative_outco.xml",
+   "sha256": "0943617f6e83f0ae1ce460992cdd309be70794b4bb184e4fd042e4bfe51298eb",
+   "indexed_units": 9,
+   "chunks": 35,
+   "type": "jats-xml",
+   "pmcid": "PMC12914454"
+  },
+  {
+   "path": "data/open_access/PMC13015174_perioperative_outcomes_and_anesthetic_challenges_of_robotic_.xml",
+   "sha256": "86c0a3339245a198aabb75dcc00b0c851c6ae166b5ac5ce8bd23b864e8f5f129",
+   "indexed_units": 6,
+   "chunks": 51,
+   "type": "jats-xml",
+   "pmcid": "PMC13015174"
+  },
+  {
+   "path": "data/open_access/PMC13028483_effect_of_dexmedetomidine_combined_with_the_modified_trendel.xml",
+   "sha256": "bec7d9df65af2dd856056646339ed752f9c90382bbc3977b6a7cd7a41cea6e0c",
+   "indexed_units": 8,
+   "chunks": 29,
+   "type": "jats-xml",
+   "pmcid": "PMC13028483"
+  },
+  {
+   "path": "data/open_access/PMC13040841_enhanced_recovery_after_radical_cystectomy_for_bladder_cance.xml",
+   "sha256": "335a2d27f4db0ad5968093b7f20913b353f78b4f33479dc42b78036fe2d3d4ca",
+   "indexed_units": 10,
+   "chunks": 50,
+   "type": "jats-xml",
+   "pmcid": "PMC13040841"
+  },
+  {
+   "path": "data/open_access/PMC13073390_impact_of_3d_virtual_modeling_on_perioperative_outcomes_in_r.xml",
+   "sha256": "59c8fb881bea58675be445a742fea8f7f0587ae0cc1f0890e957c61ed56e1c61",
+   "indexed_units": 6,
+   "chunks": 36,
+   "type": "jats-xml",
+   "pmcid": "PMC13073390"
+  },
+  {
+   "path": "data/open_access/PMC13160930_anthropometric_assessment_of_obesity_in_robotic_assisted_lap.xml",
+   "sha256": "305bc4bfcdea0512f63e7588a7fd4cc43403602255eae47fa2a4c456587ce69c",
+   "indexed_units": 6,
+   "chunks": 32,
+   "type": "jats-xml",
+   "pmcid": "PMC13160930"
+  },
+  {
+   "path": "data/open_access/PMC13175901_driving_pressure_guided_ventilation_in_robot_assisted_laparo.xml",
+   "sha256": "861c13d40a89508e745a1c6675c8d0a6cddd688553bb9704cce4cd50d993c9d9",
+   "indexed_units": 7,
+   "chunks": 47,
+   "type": "jats-xml",
+   "pmcid": "PMC13175901"
+  },
+  {
+   "path": "data/open_access/PMC13208871_postoperative_patient_reported_visual_symptoms_after_robot_a.xml",
+   "sha256": "0d6bdf535ec630fa2d79189685843f096c5943dff650d42dd5e498692205f0c2",
+   "indexed_units": 7,
+   "chunks": 44,
+   "type": "jats-xml",
+   "pmcid": "PMC13208871"
+  },
+  {
+   "path": "data/open_access/PMC13219256_angular_threshold_for_intraocular_pressure_elevation_during_.xml",
+   "sha256": "492d118d3e2f501279fe7614c5823d22f7d035ae7654115ccc87277097df0e0e",
+   "indexed_units": 10,
+   "chunks": 37,
+   "type": "jats-xml",
+   "pmcid": "PMC13219256"
+  },
+  {
+   "path": "data/open_access/PMC13331212_prehabilitation_in_preparation_for_surgery.xml",
+   "sha256": "40b258f03c257febdc860a6817865d193be3962740c4ea3ee6033c17ef70383a",
+   "indexed_units": 4,
+   "chunks": 67,
+   "type": "jats-xml",
+   "pmcid": "PMC13331212"
+  },
+  {
+   "path": "data/open_access/PMC13385023_reras_does_age_define_recovery_the_role_of_patient_character.xml",
+   "sha256": "a9e96c09ad99fa515fb5f75d7c7792e266e2e3cbbef02e1c45e73cc06d8df2bb",
+   "indexed_units": 9,
+   "chunks": 39,
+   "type": "jats-xml",
+   "pmcid": "PMC13385023"
+  },
+  {
+   "path": "data/open_access/PMC13391443_nirs_monitoring_during_steep_trendelenburg_in_robotic_prosta.xml",
+   "sha256": "9f39716e6f9b87ea4dbf010f416e9bd7aa2909a367f24c1314d7dd13db2069be",
+   "indexed_units": 10,
+   "chunks": 52,
+   "type": "jats-xml",
+   "pmcid": "PMC13391443"
+  },
+  {
+   "path": "data/open_access/PMC13508423_post_operative_pain_nausea_vomiting_and_optic_nerve_sheath_d.xml",
+   "sha256": "133f9fc0feec6d372793ed2c915aace43d00e6f97d0ae5ccf8d6e1c44cb34bd3",
+   "indexed_units": 10,
+   "chunks": 45,
+   "type": "jats-xml",
+   "pmcid": "PMC13508423"
+  },
+  {
+   "path": "data/open_access/PMC13546013_incidence_and_risk_factors_for_postoperative_delirium_follow.xml",
+   "sha256": "04fde87d8e930e5b05624a97131ab293fd31e65605bd132b171cb85f4ea7f16f",
+   "indexed_units": 6,
+   "chunks": 39,
+   "type": "jats-xml",
+   "pmcid": "PMC13546013"
+  },
+  {
+   "path": "data/open_access/PMC13573488_short_term_home_based_multimodal_prehabilitation_for_periope.xml",
+   "sha256": "f1951ebec3819aa12171f7a2f6d0609049b7c0248a5574202ee5128371b09036",
+   "indexed_units": 6,
+   "chunks": 48,
+   "type": "jats-xml",
+   "pmcid": "PMC13573488"
+  },
+  {
+   "path": "data/open_access/PMC13607426_clinical_and_economic_outcomes_associated_with_structured_pr.xml",
+   "sha256": "21d4a8ac676c148346440d6b1cceedc7f01c2b14018fb3b1acda3214e3e4c475",
+   "indexed_units": 6,
+   "chunks": 114,
+   "type": "jats-xml",
+   "pmcid": "PMC13607426"
+  },
+  {
+   "path": "data/open_access/PMC13634019_perioperative_management_and_challenges_of_robotic_assisted_.xml",
+   "sha256": "882eebd1fdd742b8c800897fb8701b0ce5f21d6d5e1e83f48ed08db6e243f6af",
+   "indexed_units": 7,
+   "chunks": 46,
+   "type": "jats-xml",
+   "pmcid": "PMC13634019"
+  },
+  {
+   "path": "data/open_access/PMC13741077_chinese_expert_consensus_on_robot_assisted_laparoscopic_part.xml",
+   "sha256": "1fc7b20f645e73ec1abde7bd7de1b5d5d3fc7cfc12199649b11a1c4ef6b6bc7a",
+   "indexed_units": 7,
+   "chunks": 48,
+   "type": "jats-xml",
+   "pmcid": "PMC13741077"
+  },
+  {
+   "path": "data/open_access/PMC4552736_the_intraocular_pressure_under_deep_versus_moderate_neuromus.xml",
+   "sha256": "be3bf7d65201d0c5f4dc848d7449f9a4a6fed51afe321bce936c793c34900f7f",
+   "indexed_units": 6,
+   "chunks": 34,
+   "type": "jats-xml",
+   "pmcid": "PMC4552736"
+  },
+  {
+   "path": "data/open_access/PMC5061107_enhanced_recovery_after_surgery_eras_for_gastrointestinal_su.xml",
+   "sha256": "c36e0041cf84a1266d73c671531b2de70abeb83753e427aa0aa72e79baa1abcb",
+   "indexed_units": 8,
+   "chunks": 124,
+   "type": "jats-xml",
+   "pmcid": "PMC5061107"
+  },
+  {
+   "path": "data/open_access/PMC5351936_changes_in_intraocular_pressure_and_optic_nerve_sheath_diame.xml",
+   "sha256": "de50e8d7c70d9ebb828009f6371b58dbbe8f88b511f735f420c6c09a34b843a1",
+   "indexed_units": 8,
+   "chunks": 28,
+   "type": "jats-xml",
+   "pmcid": "PMC5351936"
+  },
+  {
+   "path": "data/open_access/PMC6038804_guidelines_for_postoperative_care_in_gynecologic_oncology_su.xml",
+   "sha256": "78c8f424ab4108f864569f1e4ecf1ebb14a1aaa7f96921d0be68ad38171d3242",
+   "indexed_units": 13,
+   "chunks": 49,
+   "type": "jats-xml",
+   "pmcid": "PMC6038804"
+  },
+  {
+   "path": "data/rarp_perioperative_care.pdf",
+   "sha256": "005931b84c2e134d3376385951e3cc8f83fefe797c89ba2b9fb5edd9efe08127",
+   "indexed_units": 8,
+   "chunks": 57,
+   "type": "pdf",
+   "pmcid": ""
+  },
+  {
+   "path": "data/rarp_preoperative_planning.pdf",
+   "sha256": "8f50ce244969f76d46ebe4ff787a5d02e6bd1c8ba145303bcd56f7aa27e2bf13",
+   "indexed_units": 7,
+   "chunks": 50,
+   "type": "pdf",
+   "pmcid": ""
+  },
+  {
+   "path": "data/robotic_anesthesia_review.pdf",
+   "sha256": "5e08214df142b57542fe7656ccaf5ce5b426de05a5996ac5e13179f53c1cbd5b",
+   "indexed_units": 9,
+   "chunks": 55,
+   "type": "pdf",
+   "pmcid": ""
+  },
+  {
+   "path": "data/robotic_positioning_complications.pdf",
+   "sha256": "df5a7c80291bd1914da3c0871b4126816627ae6ac8af12303674ec054ce64917",
+   "indexed_units": 9,
+   "chunks": 49,
+   "type": "pdf",
+   "pmcid": ""
+  },
+  {
+   "path": "data/open_access/PMC11076952_an_institutional_experience_of_intraoperative_neurophysiolog.xml",
+   "sha256": "b0724bb67d07983132d292bd23d08189a07a6482f131b5f5d9e6beb3ef459e3a",
+   "indexed_units": 6,
+   "chunks": 19,
+   "type": "jats-xml",
+   "pmcid": "PMC11076952"
+  },
+  {
+   "path": "data/open_access/PMC13740566_incidence_and_clinical_course_of_access_specific_morbidity_f.xml",
+   "sha256": "ba0dd19026e4d3742a841f32230292f64271133fafc2e7cdf398577b254a5b17",
+   "indexed_units": 10,
+   "chunks": 37,
+   "type": "jats-xml",
+   "pmcid": "PMC13740566"
+  },
+  {
+   "path": "data/open_access/PMC9314274_the_advantages_of_robotic_over_open_thyroidectomy_in_thyroid.xml",
+   "sha256": "a9029696caec98934ad33f86fa154eb432bdceec73cc22ac3c0aa6234adcc011",
+   "indexed_units": 6,
+   "chunks": 29,
+   "type": "jats-xml",
+   "pmcid": "PMC9314274"
+  }
+ ]
+}
