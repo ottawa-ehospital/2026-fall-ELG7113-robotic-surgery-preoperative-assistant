@@ -1,0 +1,46 @@
+stage,index_version,question_id,n,mean_ms,median_ms,sd_ms,min_ms,max_ms
+module_imports (once),-,-,1,10393.298,10393.298,,10393.298,10393.298
+embedding_init,-,-,1,16890.82,16890.82,,16890.82,16890.82
+first_embedding,-,-,1,59.709,59.709,,59.709,59.709
+index_load,Midterm (6 PDFs),-,10,16.358,15.894,2.808,12.814,20.414
+query_embedding,Midterm (6 PDFs),Q1,10,18.216,16.867,2.775,16.117,24.131
+warm_retrieval,Midterm (6 PDFs),Q1,10,39.735,38.764,2.536,37.159,45.692
+query_embedding,Midterm (6 PDFs),Q2,10,25.768,20.354,12.846,17.408,58.227
+warm_retrieval,Midterm (6 PDFs),Q2,10,48.249,45.937,9.853,39.354,71.061
+query_embedding,Midterm (6 PDFs),Q3,10,32.98,23.836,24.331,15.831,88.983
+warm_retrieval,Midterm (6 PDFs),Q3,10,62.769,49.392,30.565,37.687,133.343
+query_embedding,Midterm (6 PDFs),Q4,10,33.522,23.027,31.476,19.297,122.418
+warm_retrieval,Midterm (6 PDFs),Q4,10,65.725,48.479,33.461,44.758,131.893
+query_embedding,Midterm (6 PDFs),Q5,10,43.533,24.571,34.474,16.375,101.568
+warm_retrieval,Midterm (6 PDFs),Q5,10,56.697,54.754,8.688,49.491,78.701
+query_embedding,Midterm (6 PDFs),Q6,10,36.199,24.283,28.283,15.933,96.882
+warm_retrieval,Midterm (6 PDFs),Q6,10,65.644,51.255,31.315,44.449,129.235
+query_embedding,Midterm (6 PDFs),Q7,10,38.416,23.815,33.102,17.394,103.426
+warm_retrieval,Midterm (6 PDFs),Q7,10,69.982,54.791,37.402,44.422,155.166
+query_embedding,Midterm (6 PDFs),Q8,10,32.897,24.081,23.647,15.715,87.287
+warm_retrieval,Midterm (6 PDFs),Q8,10,71.03,51.154,36.725,42.764,139.584
+query_embedding,Midterm (6 PDFs),E3,10,45.194,23.215,37.999,19.473,113.593
+warm_retrieval,Midterm (6 PDFs),E3,10,53.214,51.65,9.885,41.967,74.362
+index_load,Final (40 docs),-,10,56.336,29.694,77.489,28.274,276.475
+query_embedding,Final (40 docs),Q1,10,56.389,36.572,42.242,18.105,130.105
+warm_retrieval,Final (40 docs),Q1,10,57.704,53.326,17.649,43.714,104.095
+query_embedding,Final (40 docs),Q2,10,49.905,29.109,34.045,24.911,110.447
+warm_retrieval,Final (40 docs),Q2,10,74.003,59.827,31.951,53.631,153.134
+query_embedding,Final (40 docs),Q3,10,37.434,25.415,27.449,17.103,95.483
+warm_retrieval,Final (40 docs),Q3,10,71.072,56.569,33.905,44.18,138.75
+query_embedding,Final (40 docs),Q4,10,54.263,23.726,43.789,15.758,126.713
+warm_retrieval,Final (40 docs),Q4,10,55.473,53.635,10.646,40.671,70.938
+query_embedding,Final (40 docs),Q5,10,41.302,23.369,39.709,17.073,125.119
+warm_retrieval,Final (40 docs),Q5,10,68.95,52.908,37.043,42.881,146.915
+query_embedding,Final (40 docs),Q6,10,49.41,23.682,44.035,17.004,122.198
+warm_retrieval,Final (40 docs),Q6,10,52.794,50.119,8.412,43.911,70.044
+query_embedding,Final (40 docs),Q7,10,41.899,24.991,37.67,17.58,123.544
+warm_retrieval,Final (40 docs),Q7,10,72.463,54.553,32.224,44.559,141.405
+query_embedding,Final (40 docs),Q8,10,46.152,30.308,29.51,21.347,100.665
+warm_retrieval,Final (40 docs),Q8,10,61.712,50.893,23.553,42.332,106.201
+query_embedding,Final (40 docs),E3,10,42.337,26.203,38.732,18.858,125.129
+warm_retrieval,Final (40 docs),E3,10,67.24,54.982,33.806,42.739,137.455
+query_embedding,Midterm (6 PDFs),ALL,90,34.08,22.907,27.475,15.715,122.418
+warm_retrieval,Midterm (6 PDFs),ALL,90,59.227,49.682,26.704,37.159,155.166
+query_embedding,Final (40 docs),ALL,90,46.566,26.13,36.649,15.758,130.105
+warm_retrieval,Final (40 docs),ALL,90,64.601,54.37,27.218,40.671,153.134

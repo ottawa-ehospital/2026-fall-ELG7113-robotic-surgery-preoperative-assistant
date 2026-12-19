@@ -1,0 +1,30 @@
+﻿run_id,attempt,timestamp,question_id,question,mode,status,error,refusal,answer_origin,live_records_retrieved,live_search_status,passages_used,distinct_sources,latency_s,model,temperature_sent,max_tokens,kb_documents,kb_chunks,manifest_sha256,medibot_sha256,answer
+X3-Q1-Local,1,2026-12-14T12:04:26,Q1,Why is preoperative surgical planning important before robotic-assisted radical prostatectomy?,Local,ok,,No,Local Knowledge Base,0,off,5,3,60.43,qwen/qwen3.8-27b,1e-08,900,40,2619,fe425af919584e9b6c8070d8f9addfbccabbb07b2f1c324d90e17d7ee45b3f9b,58d747ad674a1d462b2c48485dbae9afe8305a8761fc811589412cd7a164713f,"Preoperative surgical planning for robotic-assisted radical prostatectomy (RARP) is important because it:
+
+*   Formalizes the principles and core components of the planning process.
+*   Aims to standardize the components and processes involved to reduce variation in surgical decision-making.
+*   Supports improved patient outcomes."
+X3-Q1-Hybrid,1,2026-12-14T12:06:31,Q1,Why is preoperative surgical planning important before robotic-assisted radical prostatectomy?,Hybrid,ok,,No,Hybrid (Local Knowledge Base + Live Literature),200,ok,5,5,73.44,qwen/qwen3.8-27b,1e-08,900,40,2619,fe425af919584e9b6c8070d8f9addfbccabbb07b2f1c324d90e17d7ee45b3f9b,58d747ad674a1d462b2c48485dbae9afe8305a8761fc811589412cd7a164713f,"*   A preoperative surgical plan is essential prior to undertaking any robotic-assisted radical prostatectomy (RARP).
+*   It facilitates the optimal execution of surgery.
+*   It provides the best available information to the surgeon to refine the technique.
+*   It potentially improves oncological, perioperative, and functional outcomes."
+X3-Q3-Local,1,2026-12-14T12:08:50,Q3,How should DOACs be managed before high-bleeding-risk surgery?,Local,ok,,Yes (exact fallback),Local Knowledge Base,0,off,5,4,2.22,qwen/qwen3.8-27b,1e-08,900,40,2619,fe425af919584e9b6c8070d8f9addfbccabbb07b2f1c324d90e17d7ee45b3f9b,58d747ad674a1d462b2c48485dbae9afe8305a8761fc811589412cd7a164713f,Not found in the provided sources.
+X3-Q3-Hybrid,1,2026-12-14T12:09:57,Q3,How should DOACs be managed before high-bleeding-risk surgery?,Hybrid,ok,,No,Hybrid (Local Knowledge Base + Live Literature),200,ok,5,5,111.89,qwen/qwen3.8-27b,1e-08,900,40,2619,fe425af919584e9b6c8070d8f9addfbccabbb07b2f1c324d90e17d7ee45b3f9b,58d747ad674a1d462b2c48485dbae9afe8305a8761fc811589412cd7a164713f,"*   **Interruption:** DOACs can be interrupted for planned procedures without the need for ""bridging"" with low-molecular-weight heparin (LMWH).
+*   **Resumption:** For high-bleeding-risk surgery or procedures, DOACs should be resumed 48 to 72 hours after the procedure.
+*   **General Recommendation:** In patients who had DOAC interruption for an elective surgery or procedure, it is suggested to resume DOACs > 24 hours after the surgery/procedure over resuming them within 24 hours.
+*   **Monitoring:** DOACs do not require routine laboratory testing."
+X3-Q5-Local,1,2026-12-14T12:12:54,Q5,What preoperative cardiovascular factors should be assessed before noncardiac surgery?,Local,ok,,No,Local Knowledge Base,0,off,4,3,3.09,qwen/qwen3.8-27b,1e-08,900,40,2619,fe425af919584e9b6c8070d8f9addfbccabbb07b2f1c324d90e17d7ee45b3f9b,58d747ad674a1d462b2c48485dbae9afe8305a8761fc811589412cd7a164713f,"*   **Perioperative Risk Assessment:** Evaluate the patient’s immediate surgical risk and determine the need for additional cardiovascular testing.
+*   **Functional Status:** Assess the patient’s functional capacity.
+*   **Cardiovascular Testing:** Consider appropriate use of cardiovascular testing and screening, which may include:
+    *   Exercise testing
+    *   Imaging
+    *   Biomarker assessment
+*   **Risk Stratification Tools:** Utilize preoperative scoring tools to identify patients at risk for complications and stratify perioperative risk. Examples include:
+    *   **P-POSSUM:** Predicts mortality and morbidity using 12 physiological and 6 operative variables.
+    *   **Lees Index:** Predicts perioperative cardiac complications using 6 preoperative clinical factors.
+    *   **Cardiovascular Risk Calculator:** Predicts myocardial infarct or cardiac arrest using 4 preoperative clinical factors."
+X3-Q5-Hybrid,1,2026-12-14T12:14:02,Q5,What preoperative cardiovascular factors should be assessed before noncardiac surgery?,Hybrid,ok,,No,Hybrid (Local Knowledge Base + Live Literature),200,ok,5,4,54.32,qwen/qwen3.8-27b,1e-08,900,40,2619,fe425af919584e9b6c8070d8f9addfbccabbb07b2f1c324d90e17d7ee45b3f9b,58d747ad674a1d462b2c48485dbae9afe8305a8761fc811589412cd7a164713f,"*   **Focused History and Physical Examination**: The preoperative cardiovascular evaluation begins with a focused history and physical examination, along with a careful review of the patient’s medical history.
+*   **Cardiac Disease Identification**: Assessment includes the identification of cardiac diseases and the use of specific biomarkers.
+*   **Right Ventricular Function**: Evaluation of right ventricular function is a component of the preoperative assessment, particularly in high-risk patients.
+*   **Stress Testing**: Preoperative stress testing may be utilized in the evaluation of patients undergoing noncardiac surgery.
+*   **Modifiable Risk Factors**: The goal is to evaluate and reduce immediate surgical risk by identifying modifiable cardiovascular risks, which informs perioperative care and management changes."

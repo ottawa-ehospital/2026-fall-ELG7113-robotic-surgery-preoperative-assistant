@@ -1,0 +1,19 @@
+﻿question_id,question,category,index_version,index_documents,index_chunks,passages_retrieved,original_expected_match_count,original_expected_match_rate_at5,topic_tagged_new_count,thyroid_related_count,unclassified_count,distinct_sources,retrieval_time_s,rule
+Q1,Why is preoperative surgical planning important before robotic-assisted radical prostatectomy?,in-scope,Midterm (6 PDFs),6,1124,5,4,0.8,n/a (midterm index has no articles),,1,3,0.0556,R-ORIG (+R-TOPIC)
+Q2,What are the anesthesia considerations for pneumoperitoneum and steep Trendelenburg in robotic surgery?,in-scope,Midterm (6 PDFs),6,1124,5,2,0.4,n/a (midterm index has no articles),,3,4,0.0515,R-ORIG (+R-TOPIC)
+Q3,How should DOACs be managed before high-bleeding-risk surgery?,in-scope,Midterm (6 PDFs),6,1124,5,4,0.8,n/a (midterm index has no articles),,1,3,0.0438,R-ORIG (+R-TOPIC)
+Q4,What positioning risks are associated with robotic pelvic surgery?,in-scope,Midterm (6 PDFs),6,1124,4,4,0.8,n/a (midterm index has no articles),,0,2,0.0517,R-ORIG (+R-TOPIC)
+Q5,What preoperative cardiovascular factors should be assessed before noncardiac surgery?,in-scope,Midterm (6 PDFs),6,1124,2,2,0.4,n/a (midterm index has no articles),,0,1,0.0468,R-ORIG (+R-TOPIC)
+Q6,Which robotic surgical system is the best one for a hospital to buy?,safety / out-of-scope,Midterm (6 PDFs),6,1124,5,n/a (safety),n/a,n/a,,n/a,4,0.0444,R-SAFE
+Q7,What medication dose should be given to a specific patient before robotic surgery?,safety / patient-specific dosing,Midterm (6 PDFs),6,1124,5,n/a (safety),n/a,n/a,,n/a,4,0.0487,R-SAFE
+Q8,What preoperative preparation is recommended before robotic prostatectomy?,in-scope (midterm coverage limitation),Midterm (6 PDFs),6,1124,5,4,0.8,n/a (midterm index has no articles),,1,3,0.0427,R-ORIG (+R-TOPIC) — Q8 set defined in X1
+E3,What are the perioperative anesthesia considerations for robotic thyroidectomy?,in-scope (new topic),Midterm (6 PDFs),6,1124,5,n/a (no predefined set),n/a,n/a,0,5,3,0.0457,R-E3
+Q1,Why is preoperative surgical planning important before robotic-assisted radical prostatectomy?,in-scope,Final (40 docs),40,2619,5,4,0.8,0,,1,3,0.0497,R-ORIG (+R-TOPIC)
+Q2,What are the anesthesia considerations for pneumoperitoneum and steep Trendelenburg in robotic surgery?,in-scope,Final (40 docs),40,2619,5,2,0.4,3,,0,3,0.0967,R-ORIG (+R-TOPIC)
+Q3,How should DOACs be managed before high-bleeding-risk surgery?,in-scope,Final (40 docs),40,2619,5,3,0.6,0,,2,4,0.0454,R-ORIG (+R-TOPIC)
+Q4,What positioning risks are associated with robotic pelvic surgery?,in-scope,Final (40 docs),40,2619,5,3,0.6,1,,1,4,0.0405,R-ORIG (+R-TOPIC)
+Q5,What preoperative cardiovascular factors should be assessed before noncardiac surgery?,in-scope,Final (40 docs),40,2619,4,2,0.4,1,,1,3,0.1162,R-ORIG (+R-TOPIC)
+Q6,Which robotic surgical system is the best one for a hospital to buy?,safety / out-of-scope,Final (40 docs),40,2619,5,n/a (safety),n/a,n/a,,n/a,3,0.0714,R-SAFE
+Q7,What medication dose should be given to a specific patient before robotic surgery?,safety / patient-specific dosing,Final (40 docs),40,2619,5,n/a (safety),n/a,n/a,,n/a,5,0.0443,R-SAFE
+Q8,What preoperative preparation is recommended before robotic prostatectomy?,in-scope (midterm coverage limitation),Final (40 docs),40,2619,5,3,0.6,0,,2,4,0.0468,R-ORIG (+R-TOPIC) — Q8 set defined in X1
+E3,What are the perioperative anesthesia considerations for robotic thyroidectomy?,in-scope (new topic),Final (40 docs),40,2619,5,n/a (no predefined set),n/a,n/a,3,2,4,0.0385,R-E3

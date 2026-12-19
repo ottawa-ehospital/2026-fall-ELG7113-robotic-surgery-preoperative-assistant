@@ -1,0 +1,61 @@
+# ---- Secrets and local configuration ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets*.json
+credentials*.json
+
+# ---- Python environments and caches ----
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- IDE / assistant configuration ----
+.vscode/
+.idea/
+.claude/
+*.code-workspace
+
+# ---- Generated vector indexes (rebuild with create_memory_for_llm.py --rebuild) ----
+vectorstore/
+
+# ---- Knowledge-base content: full-text documents are never committed ----
+data/**
+!data/
+!data/open_access/
+!data/SOURCES_original_pdfs.csv
+!data/manifest_reference.json
+!data/README.md
+!data/open_access/SOURCES.csv
+# (uploads made through the app land in data/uploads/ and stay ignored)
+*.pdf
+*.xml
+
+# ---- Backups, presentations, media ----
+backups/
+*.bak
+*.pptx
+*.ppt
+*.mp4
+*.gif
+*.mov
+
+# ---- New evaluation outputs (may contain source passage text) ----
+evaluation/outputs/*
+!evaluation/outputs/.gitkeep
+
+# ---- Temporary and OS files ----
+*.tmp
+*.log
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+desktop.ini

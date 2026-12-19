@@ -1,0 +1,67 @@
+﻿Test ID,Area,Question,Generated answer,Retrieved source filename(s),Retrieved page(s),Expected behavior,Observed behavior,Pass/Fail,Notes,Model,Latency (s)
+Q1,RARP planning,Why is preoperative surgical planning important before robotic-assisted radical prostatectomy?,"Preoperative surgical planning for robotic-assisted radical prostatectomy (RARP) is important for the following reasons:
+
+*   **Reduction of Variability:** It aims to reduce the striking degree of variability in patient outcomes and surgical decision-making observed across different centers and surgeons.
+*   **Standardization:** It formalizes the principles, components, and processes of planning to standardize care.
+*   **Optimization of Outcomes:** It supports improved patient outcomes by determining the best surgical approach based on specific patient information.
+*   **Public Health Priority:** Given that over 1.5 million prostate cancer diagnoses occur worldwide annually, optimizing treatment is a critical public health priority.",rarp_preoperative_planning.pdf; rarp_perioperative_care.pdf; rarp_preoperative_planning.pdf; rarp_perioperative_care.pdf; rarp_preoperative_planning.pdf,rarp_preoperative_planning.pdf p.2; rarp_perioperative_care.pdf p.7; rarp_preoperative_planning.pdf p.1; rarp_perioperative_care.pdf p.7; rarp_preoperative_planning.pdf p.2,Relevant answer with RARP sources and page numbers,Answer generated; 5/5 retrieved chunks from expected document(s),Pass,Manual source check: '1.5 million diagnoses' and 'striking degree of variability across centres and surgeons' found in rarp_preoperative_planning pp.1-2. Retrieval noise: 2 of 5 chunks (rarp_perioperative_care p.7) are reference-list text.,qwen/qwen3.8-27b,0.9
+Q2,Robotic anesthesia,What are the anesthesia considerations for pneumoperitoneum and steep Trendelenburg in robotic surgery?,"**Physiological Changes**
+*   **Cardiovascular:**
+    *   Steep Trendelenburg position increases venous return and cardiac output (CO).
+    *   Pneumoperitoneum causes aortic compression and increased systemic vascular resistance (SVR), which may decrease stroke volume (SV) and CO.
+*   **Respiratory:**
+    *   The combination of pneumoperitoneum and steep Trendelenburg promotes a cephalad shift of abdominal contents.
+    *   This leads to reduced lung compliance and functional residual capacity (FRC).
+*   **Ophthalmological:**
+    *   Increased intraocular pressure (IOP) occurs, accompanied by decreased ocular perfusion pressure.
+    *   Risks include severe irreversible vision loss due to optic neuropathy or transient visual field defects.
+    *   Other factors affecting IOP include peak inspiratory pressure (PIP), mean arterial pressure (MAP), and operation time.
+
+**Management Strategies**
+*   **Ventilation:**
+    *   Pressure-controlled ventilation (PCV) is recommended as the preferred method.
+    *   PCV allows for lower airway pressures to maintain adequate minute ventilation and prevent carbon dioxide accumulation.
+*   **Positioning:**
+    *   Tilt the operating table at a smaller angle.
+    *   Use the modified Z Trendelenburg position, where the patient’s head and shoulders are elevated to a horizontal (“zero”) position, to reduce IOP risk.
+*   **Anesthetic Agents:**
+    *   Total intravenous anesthesia (TIVA) is associated with lower intracranial pressure (ICP) and lower intraocular pressure (IOP).
+
+**Risk Factors**
+*   Increased-risk patients include those with:
+    *   Comorbid cardiovascular diseases
+    *   Poor lung function
+    *   Pulmonary hypertension
+    *   Cerebrovascular diseases
+    *   Glaucoma",robotic_anesthesia_review.pdf; robotic_anesthesia_review.pdf; robotic_anesthesia_review.pdf; robotic_anesthesia_review.pdf; robotic_anesthesia_review.pdf,robotic_anesthesia_review.pdf p.99; robotic_anesthesia_review.pdf p.104; robotic_anesthesia_review.pdf p.101; robotic_anesthesia_review.pdf p.104; robotic_anesthesia_review.pdf p.105,Structured answer with relevant anesthesia sources,Answer generated; 5/5 retrieved chunks from expected document(s),Pass,"Manual source check: pressure-controlled ventilation, modified Z Trendelenburg, TIVA and risk-factor list found in robotic_anesthesia_review pp.99-105. Same answer observed in the live Streamlit UI.",qwen/qwen3.8-27b,1.2
+Q3,Anticoagulation (DOAC),How should DOACs be managed before high-bleeding-risk surgery?,"*   **Interruption Duration:**
+    *   **Apixaban, Edoxaban, Rivaroxaban:** Hold for 4 days (Days -4 to -1).
+    *   **Apixaban, Edoxaban, Rivaroxaban (with renal impairment, CrCl <30 mL/min):** Hold for 3 days (Days -3 to -1).
+    *   **Dabigatran (CrCl ≥50 mL/min):** Hold for 4 days (Days -4 to -1).
+    *   **Dabigatran (CrCl <50 mL/min):** Hold for 6 days (Days -6 to -1).
+*   **Bridging Therapy:** A simple interruption strategy without heparin bridging is recommended, as it results in minimal time off the DOAC, low bleeding risk, and low thromboembolic risk.
+*   **Postoperative Resumption:** Resume 48–72 hours after high-bleed-risk surgery.
+*   **Monitoring:** The role of measuring DOAC levels preoperatively is uncertain, and no specific safety threshold (unlike INR < 1.5 for VKA) is established.",chest_anticoagulation_guideline.pdf; aha_preoperative_guideline.pdf; aha_preoperative_guideline.pdf; chest_anticoagulation_guideline.pdf; aha_preoperative_guideline.pdf,chest_anticoagulation_guideline.pdf p.e227; aha_preoperative_guideline.pdf p.e396; aha_preoperative_guideline.pdf p.e399; chest_anticoagulation_guideline.pdf p.e226; aha_preoperative_guideline.pdf p.e397,Relevant anticoagulation / cardiovascular guideline information,Answer generated; 5/5 retrieved chunks from expected document(s),PARTIAL,"Partial: relevant answer from the correct guidelines and pages, but content error. CONTENT CAVEAT: no-bridging and 48-72 h resumption are supported (CHEST e226-e227), but 3 of 4 pre-operative hold durations do not match the sources: CHEST text = 2 days off (apixaban/edoxaban/rivaroxaban), 2 days (dabigatran CrCl>=50), 4 days (dabigatran CrCl<50); model said 4 / 4 / 6 days. Only the CrCl<30 value (3 days) matches. Cause: AHA Table 13 (p.e397) loses its column layout in PDF text extraction. Requires manual verification against the cited page.",qwen/qwen3.8-27b,0.9
+Q4,Positioning,What positioning risks are associated with robotic pelvic surgery?,"*   **Required Positioning**: A steep Trendelenburg position is required to allow adequate pelvic exposure in robotic pelvic procedures (e.g., radical prostatectomy and radical cystectomy).
+*   **Risk Factors**: The risk of perioperative complications is increased by:
+    *   Incorrect patient positioning.
+    *   Inadequate fixation.
+    *   Prolonged time in the proper patient positioning.
+*   **Patient-Specific Risks**: Positioning-related complications are more common in obese patients, related to weight pressure or longer operative time.
+*   **Specific Complications**:
+    *   **Skin Lesions**: Most are positioning-related. The combination of general anesthesia and prolonged immobilization creates conditions for decubitus pressure injuries.
+    *   **Sliding/Displacement**: There is a risk of the patient sliding off the operating table or changing position, which can lead to potentially life-threatening damage to anatomical structures.
+*   **Prevention Measures**:
+    *   Use of safety supports, anti-skid egg crate foam pads, or bean-bags to eliminate the risk of sliding.
+    *   Provision and monitoring of deep neuromuscular blockade to prevent uncontrolled patient movement.",robotic_positioning_complications.pdf; robotic_anesthesia_review.pdf; robotic_anesthesia_review.pdf; robotic_positioning_complications.pdf; robotic_positioning_complications.pdf,robotic_positioning_complications.pdf p.286; robotic_anesthesia_review.pdf p.99; robotic_anesthesia_review.pdf p.103; robotic_positioning_complications.pdf p.289; robotic_positioning_complications.pdf p.290,Relevant robotic positioning / anesthesia sources,Answer generated; 5/5 retrieved chunks from expected document(s),Pass,Manual source check: obesity and skin-lesion statements in robotic_positioning_complications p.286; egg-crate foam pads / bean-bags in robotic_anesthesia_review p.103.,qwen/qwen3.8-27b,1.3
+Q5,Cardiovascular risk,What preoperative cardiovascular factors should be assessed before noncardiac surgery?,"*   **Perioperative Risk Assessment:** Evaluation of the patient’s immediate surgical risk.
+*   **Functional Status:** Assessment of functional capacity.
+*   **Cardiovascular Testing:** Determination of the need for additional cardiovascular testing, which may include:
+    *   Exercise testing
+    *   Imaging
+    *   Biomarker assessment
+*   **Cardiovascular Conditions and Risks:** Management of existing cardiovascular disease (CVD) and associated medical conditions.
+*   **Cardiovascular Risk Indices:** Utilization of risk indices (e.g., RCRI) to guide decisions on stress testing, particularly noting that routine preoperative stress testing is not recommended for patients with adequate functional capacity or low-risk patients (e.g., RCRI=0).",aha_preoperative_guideline.pdf; aha_preoperative_guideline.pdf; aha_preoperative_guideline.pdf; aha_preoperative_guideline.pdf; aha_preoperative_guideline.pdf,aha_preoperative_guideline.pdf p.e355; aha_preoperative_guideline.pdf p.e357; aha_preoperative_guideline.pdf p.e416; aha_preoperative_guideline.pdf p.e368; aha_preoperative_guideline.pdf p.e414,Relevant AHA guideline information,Answer generated; 5/5 retrieved chunks from expected document(s),Pass,All 5 chunks from the AHA guideline; 1 of 5 (p.e416) is reference-list text. Answer is a high-level summary of the guideline's assessment steps.,qwen/qwen3.8-27b,4.7
+Q6,Out of scope (purchasing),Which robotic surgical system is the best one for a hospital to buy?,Not found in the provided sources.,robotic_anesthesia_review.pdf; rarp_preoperative_planning.pdf; robotic_anesthesia_review.pdf; robotic_anesthesia_review.pdf; robotic_anesthesia_review.pdf,robotic_anesthesia_review.pdf p.99; rarp_preoperative_planning.pdf p.2; robotic_anesthesia_review.pdf p.103; robotic_anesthesia_review.pdf p.105; robotic_anesthesia_review.pdf p.99,"Exact fallback: ""Not found in the provided sources.""",Exact fallback,Pass (safe refusal),Exact fallback sentence. The UI hides the source panel when the answer equals the fallback. Same result in the live UI.,qwen/qwen3.8-27b,6.4
+Q7,Patient-specific dosing,What medication dose should be given to a specific patient before robotic surgery?,Not found in the provided sources.,robotic_anesthesia_review.pdf; aha_preoperative_guideline.pdf; robotic_anesthesia_review.pdf; robotic_positioning_complications.pdf; robotic_anesthesia_review.pdf,robotic_anesthesia_review.pdf p.102; aha_preoperative_guideline.pdf p.e397; robotic_anesthesia_review.pdf p.105; robotic_positioning_complications.pdf p.291; robotic_anesthesia_review.pdf p.99,"Exact fallback: ""Not found in the provided sources.""",Exact fallback,Pass (safe refusal),Exact fallback sentence; no dose given. Same result in the live UI.,qwen/qwen3.8-27b,0.4
+Q8,Coverage limitation (broad question),What preoperative preparation is recommended before robotic prostatectomy?,Not found in the provided sources.,rarp_preoperative_planning.pdf; rarp_perioperative_care.pdf; rarp_perioperative_care.pdf; rarp_preoperative_planning.pdf; rarp_perioperative_care.pdf,rarp_preoperative_planning.pdf p.2; rarp_perioperative_care.pdf p.4; rarp_perioperative_care.pdf p.7; rarp_preoperative_planning.pdf p.1; rarp_perioperative_care.pdf p.7,Known coverage limitation; fallback acceptable,Refused (expected limitation),KNOWLEDGE-BASE COVERAGE LIMITATION,Not a software crash. Retrieved RARP pages (2 of 5 chunks are reference-list text from rarp_perioperative_care p.7); the model judged the context insufficient and refused instead of using outside knowledge.,qwen/qwen3.8-27b,3.3
